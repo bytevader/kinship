@@ -81,7 +81,7 @@ jobs:
           # Only main writes the cache, so a pull request cannot poison it.
           save-if: ${{ github.ref == 'refs/heads/main' }}
           key: coverage
-      - uses: taiki-e/install-action@b1bff72f9b577aab3eca17ec2d85fb5926c2c457 # v2.90.19
+      - uses: taiki-e/install-action@f3a5dec8ce3745cc672898b7480dc5425573cb87 # v2.91.8
         with:
           tool: cargo-llvm-cov
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
